@@ -308,3 +308,5 @@ dialog small { display:block; color:var(--muted); font-weight:400 }
   html { scroll-behavior:auto }
   *,*::before,*::after { transition:none !important }
 }
+
+.art-api{background:radial-gradient(ellipse at 51% 42%,#36ebae44,transparent 58%),linear-gradient(125deg,#0e241f,#172c35);position:relative}.art-api:after{content:'{ API }';position:absolute;inset:0;display:grid;place-items:center;color:#a6f4d6;font:700 clamp(1.3rem,3vw,2.15rem)/1 ui-monospace,monospace;letter-spacing:.14em}
